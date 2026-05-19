@@ -1,0 +1,4 @@
+﻿qwen-agent[gui]>=0.0.25
+json5>=0.9.14
+python-dotenv>=1.0.0
+soundfile>=0.12.1

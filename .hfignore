@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.git/
+workspace/
+run.ps1
+run.bat
+test_agent.py
